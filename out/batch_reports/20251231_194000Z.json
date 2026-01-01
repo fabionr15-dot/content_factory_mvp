@@ -1,0 +1,28 @@
+{
+  "run_id": "20251231_194000Z",
+  "created_at_utc": "2025-12-31T15:27:23Z",
+  "items": [
+    {
+      "profile": "client_profile_landscaper_cyprus.json",
+      "ok": true,
+      "output_dir": "out/cy_landscaper_premium_01/20251231_194000Z",
+      "error": null,
+      "warnings": [],
+      "profile_hash": "4cde0ffc145f9d1506d194f23040b2be92ca0621347338f016b7cb18db6d605a",
+      "generator": {
+        "mode": "fallback_deterministic"
+      }
+    },
+    {
+      "profile": "client_profile_landscaper_cyprus_02.json",
+      "ok": true,
+      "output_dir": "out/cy_landscaper_premium_02/20251231_194000Z",
+      "error": null,
+      "warnings": [],
+      "profile_hash": "6c66d97dd47480b32dcea04a761476c434c9eec97bb7e3cce4bd028d00a47128",
+      "generator": {
+        "mode": "fallback_deterministic"
+      }
+    }
+  ]
+}

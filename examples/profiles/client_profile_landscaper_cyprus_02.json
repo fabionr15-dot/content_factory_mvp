@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "client_id": "cy_landscaper_premium_02",
+  "brand": {
+    "name": "Mediterranean Garden Care",
+    "voice": "professional, friendly, premium",
+    "language": "en"
+  },
+  "business": {
+    "industry": "landscaping",
+    "service_area": "Cyprus",
+    "offers": [
+      "garden maintenance",
+      "irrigation checks",
+      "seasonal cleanups"
+    ],
+    "differentiators": [
+      "clear communication",
+      "premium finish",
+      "reliable visits"
+    ]
+  },
+  "seo": {
+    "primary_topics": [
+      "garden maintenance Cyprus",
+      "irrigation checks Cyprus",
+      "premium landscaping Cyprus"
+    ],
+    "avoid_claims": true
+  },
+  "publishing": {
+    "canonical_base_url": "https://example.com/blog",
+    "contact_cta": "Request a site visit and a tailored maintenance plan."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "client_id": "cy_landscaper_premium_01",
+  "run_id": "20251231_213500Z",
+  "language": "en",
+  "timebox_days": 14,
+  "created_at_utc": "2025-12-31T16:24:10Z",
+  "posts": [
+    {
+      "channel": "linkedin",
+      "intent": "educate",
+      "copy": "Cyprus gardens need a maintenance plan that respects heat and seasonality. Start with irrigation checks before adjusting anything else. A small, consistent routine beats occasional big fixes.",
+      "cta": "Request a site visit and a tailored maintenance plan.",
+      "hashtags": [
+        "landscaping",
+        "cyprus",
+        "gardenmaintenance",
+        "irrigation"
+      ],
+      "assets": {
+        "image_prompt_ids": [
+          "img_001"
+        ]
+      }
+    },
+    {
+      "channel": "instagram",
+      "intent": "community",
+      "copy": "Quick garden tip for Cyprus. Check emitters and timers before changing watering schedules. Small fixes prevent bigger stress later.",
+      "cta": "Save this for your next garden check.",
+      "hashtags": [
+        "cypruslife",
+        "garden",
+        "landscaping",
+        "homecare"
+      ],
+      "assets": {
+        "image_prompt_ids": [
+          "img_001",
+          "img_002"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ description }}" />
+    <link rel="canonical" href="{{ canonical_url }}" />
+    <meta name="robots" content="{{ robots }}" />
+    <script type="application/ld+json">
+      {{ schema_org_json }}
+    </script>
+  </head>
+  <body>
+    <main>
+      <article>
+        <header>
+          <h1>{{ h1 }}</h1>
+          <p>{{ intro }}</p>
+        </header>
+
+        {% for section in sections %}
+        <section id="{{ section.id }}">
+          <h2>{{ section.title }}</h2>
+          {% for p in section.paragraphs %}
+          <p>{{ p }}</p>
+          {% endfor %}
+          {% if section.bullets %}
+          <ul>
+            {% for b in section.bullets %}
+            <li>{{ b }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </section>
+        {% endfor %}
+
+        <footer>
+          <p><strong>Service area:</strong> {{ service_area }}</p>
+          <p><strong>Contact:</strong> {{ contact_cta }}</p>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>

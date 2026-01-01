@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "client_id": "cy_landscaper_premium_01",
+  "brand": {
+    "name": "Aegean Garden Studio",
+    "voice": "professional, friendly, premium",
+    "language": "en"
+  },
+  "business": {
+    "industry": "landscaping",
+    "service_area": "Cyprus",
+    "offers": [
+      "garden maintenance",
+      "garden design",
+      "irrigation checks",
+      "seasonal cleanups"
+    ],
+    "differentiators": [
+      "reliable scheduling",
+      "clean finish",
+      "clear recommendations"
+    ]
+  },
+  "seo": {
+    "primary_topics": [
+      "landscaping Cyprus",
+      "garden maintenance Cyprus",
+      "premium garden design"
+    ],
+    "avoid_claims": true
+  },
+  "publishing": {
+    "canonical_base_url": "https://example.com/blog",
+    "contact_cta": "Request a site visit and a tailored maintenance plan."
+  }
+}

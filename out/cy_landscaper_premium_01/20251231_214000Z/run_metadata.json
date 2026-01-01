@@ -1,0 +1,25 @@
+{
+  "run_id": "20251231_214000Z",
+  "client_id": "cy_landscaper_premium_01",
+  "profile_slug": null,
+  "generator": {
+    "mode": "openai",
+    "model": "gpt-4.1-mini",
+    "repair_used": false,
+    "prompt_chars": 939,
+    "output_chars": 3122,
+    "usage": {
+      "input_tokens": 213,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 576,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 789
+    }
+  },
+  "warnings": [],
+  "sources_used": []
+}

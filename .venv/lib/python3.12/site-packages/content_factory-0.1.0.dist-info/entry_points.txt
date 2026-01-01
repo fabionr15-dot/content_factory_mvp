@@ -1,0 +1,2 @@
+[console_scripts]
+content_factory = content_factory.cli:app

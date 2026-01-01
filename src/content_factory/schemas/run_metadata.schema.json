@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/run_metadata.schema.json",
+  "title": "Run metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["run_id", "client_id", "generator", "warnings", "sources_used"],
+  "properties": {
+    "run_id": { "type": "string", "minLength": 1 },
+    "client_id": { "type": "string", "minLength": 1 },
+    "profile_slug": { "type": ["string", "null"] },
+    "generator": {
+      "type": ["object", "null"],
+      "additionalProperties": true
+    },
+    "warnings": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sources_used": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
