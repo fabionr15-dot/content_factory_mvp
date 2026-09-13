@@ -1,0 +1,136 @@
+[
+  {
+    "id": "article_01",
+    "title": "Luxury Landscaping in Cyprus: A Calm System",
+    "topic": "Design",
+    "excerpt": "A system-first view of luxury landscaping built for heat, wind, and salt air.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_01.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Luxury landscaping is a climate-resilient system of design, build, and care."},
+      {"title": "Design Intent", "body": "Cohesive layouts reduce long-term maintenance complexity."}
+    ],
+    "faq_ids": ["faq_01", "faq_02"],
+    "internal_links": ["service_luxury_garden_design.html", "projects.html"]
+  },
+  {
+    "id": "article_02",
+    "title": "Water-Wise Gardens for Cyprus Villas",
+    "topic": "Maintenance",
+    "excerpt": "How to balance water efficiency with lush outdoor spaces.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_02.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Water-wise gardens rely on zoning, soil preparation, and drip irrigation."},
+      {"title": "Maintenance", "body": "Seasonal calibration preserves plant health."}
+    ],
+    "faq_ids": ["faq_07", "faq_08"],
+    "internal_links": ["service_garden_maintenance.html"]
+  },
+  {
+    "id": "article_03",
+    "title": "Outdoor Lighting for Mediterranean Nights",
+    "topic": "Build",
+    "excerpt": "Lighting zones that balance ambience and safety.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_03.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Layered lighting keeps gardens usable after dark."},
+      {"title": "Design", "body": "Focus on warm tones and low glare."}
+    ],
+    "faq_ids": ["faq_04", "faq_05"],
+    "internal_links": ["service_landscape_build.html"]
+  },
+  {
+    "id": "article_04",
+    "title": "Rooftop Terrace Gardens: Key Constraints",
+    "topic": "Design",
+    "excerpt": "Weight, wind, and drainage planning for rooftop gardens.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_01.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Rooftop gardens must balance load, drainage, and wind exposure."},
+      {"title": "Planning", "body": "Use lightweight containers and layered screening."}
+    ],
+    "faq_ids": ["faq_03"],
+    "internal_links": ["projects.html"]
+  },
+  {
+    "id": "article_05",
+    "title": "Coastal Planting for Salt Air",
+    "topic": "Maintenance",
+    "excerpt": "Plant selection and care for coastal exposure.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_02.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Salt-tolerant species and rinse cycles are essential."}
+    ],
+    "faq_ids": ["faq_06"],
+    "internal_links": ["service_garden_maintenance.html"]
+  },
+  {
+    "id": "article_06",
+    "title": "Landscape Build Coordination Checklist",
+    "topic": "Consulting",
+    "excerpt": "Reduce rework through early alignment.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_03.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Clear scope interfaces reduce surprises."}
+    ],
+    "faq_ids": ["faq_10"],
+    "internal_links": ["service_consulting.html"]
+  },
+  {
+    "id": "article_07",
+    "title": "Luxury Garden Maintenance Standards",
+    "topic": "Maintenance",
+    "excerpt": "What premium care looks like over time.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_01.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Premium care is consistent, documented, and proactive."}
+    ],
+    "faq_ids": ["faq_09"],
+    "internal_links": ["service_garden_maintenance.html"]
+  },
+  {
+    "id": "article_08",
+    "title": "Hardscape Materials That Age Well",
+    "topic": "Build",
+    "excerpt": "Material decisions that protect long-term quality.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_02.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Durable stone and finishes reduce maintenance load."}
+    ],
+    "faq_ids": ["faq_05"],
+    "internal_links": ["service_landscape_build.html"]
+  },
+  {
+    "id": "article_09",
+    "title": "Designing Garden Rooms",
+    "topic": "Design",
+    "excerpt": "Outdoor spaces with clear zones and flow.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_03.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Garden rooms improve privacy and usability."}
+    ],
+    "faq_ids": ["faq_02"],
+    "internal_links": ["service_luxury_garden_design.html"]
+  },
+  {
+    "id": "article_10",
+    "title": "Partnering With Architects",
+    "topic": "Consulting",
+    "excerpt": "How landscape teams align with architectural intent.",
+    "reading_time": "[placeholder]",
+    "hero_image": "journal_01.svg",
+    "sections": [
+      {"title": "Answer First", "body": "Early alignment protects design intent and reduces rework."}
+    ],
+    "faq_ids": ["faq_11"],
+    "internal_links": ["service_consulting.html"]
+  }
+]

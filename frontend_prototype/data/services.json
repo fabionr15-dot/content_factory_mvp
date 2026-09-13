@@ -1,0 +1,58 @@
+[
+  {
+    "id": "luxury_garden_design",
+    "title": "Luxury Garden Design",
+    "slug": "service_luxury_garden_design.html",
+    "hero_copy": "Design-led landscapes that feel calm, cohesive, and resilient.",
+    "outcomes": [
+      "A garden that stays elegant through heat, wind, and salt air",
+      "A coherent layout aligned with architecture",
+      "Planting plans built for long-term care"
+    ],
+    "deliverables": ["Concept plan", "Planting strategy", "Materials palette", "Build-ready documentation"],
+    "faqs": ["faq_01", "faq_02", "faq_03"],
+    "related_projects": ["project_01", "project_03", "project_05"]
+  },
+  {
+    "id": "landscape_build",
+    "title": "Landscape Build",
+    "slug": "service_landscape_build.html",
+    "hero_copy": "Precise execution with disciplined scheduling and premium finishes.",
+    "outcomes": [
+      "Reliable phase-by-phase delivery",
+      "Durable materials that age gracefully",
+      "Minimal disruption on-site"
+    ],
+    "deliverables": ["Build plan", "Site coordination", "Quality checkpoints", "Handover"],
+    "faqs": ["faq_04", "faq_05", "faq_06"],
+    "related_projects": ["project_02", "project_06", "project_09"]
+  },
+  {
+    "id": "garden_maintenance",
+    "title": "Garden Maintenance",
+    "slug": "service_garden_maintenance.html",
+    "hero_copy": "Structured care plans that protect the original design intent.",
+    "outcomes": [
+      "Seasonal care with predictable visits",
+      "Proactive plant health checks",
+      "Calm, consistent presentation"
+    ],
+    "deliverables": ["Maintenance schedule", "Seasonal adjustments", "Irrigation tuning", "Reporting"],
+    "faqs": ["faq_07", "faq_08", "faq_09"],
+    "related_projects": ["project_04", "project_07", "project_10"]
+  },
+  {
+    "id": "consulting",
+    "title": "Consulting for Architects & Developers",
+    "slug": "service_consulting.html",
+    "hero_copy": "A trusted landscape partner for coordinated delivery and risk control.",
+    "outcomes": [
+      "Detail-accurate execution",
+      "Clear scope interfaces",
+      "Reduced rework through coordination"
+    ],
+    "deliverables": ["Coordination checklist", "Technical review", "Material alignment", "Handover support"],
+    "faqs": ["faq_10", "faq_11", "faq_12"],
+    "related_projects": ["project_08", "project_11", "project_12"]
+  }
+]

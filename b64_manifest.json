@@ -1,0 +1,20 @@
+{
+  "expected_sha256": "56eb50dbcbe4f13d1d47001e696e4d88269461c97e57b750028c854fde87671e",
+  "parts": [
+    {
+      "name": "b64_part_01.txt",
+      "len": 10000,
+      "sha256": "9e7108c57a53d888255bfa5886de977d7af551982720806a776a467559df931f"
+    },
+    {
+      "name": "b64_part_02.txt",
+      "len": 10000,
+      "sha256": "7eb5aeeb5b648a553167f9c321b0c32ee1aa6b8990ada6465bb64d3269264e95"
+    },
+    {
+      "name": "b64_part_03.txt",
+      "len": 6168,
+      "sha256": "5ee1a83c3d4c147885082d3de758d2f6be454c60a51f2b9a8946aa290113bb7b"
+    }
+  ]
+}

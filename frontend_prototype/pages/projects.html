@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Projects | Green Planet Gardening</title>
+    <meta name="description" content="Filter and explore luxury landscaping projects in Cyprus." />
+    <link rel="canonical" href="[placeholder]" />
+    <meta property="og:title" content="Projects" />
+    <meta property="og:description" content="Explore premium landscaping projects." />
+    <meta property="og:image" content="../assets/img/placeholders/project_01.svg" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/pages.css" />
+  </head>
+  <body>
+    <div data-header></div>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Projects</h1>
+          <p>Filter by property type, location, scope, style, and constraints.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid cols-3">
+          <aside class="card">
+            <h2>Filters</h2>
+            <input type="text" placeholder="Search by title" data-project-search aria-label="Search projects" />
+            <form data-project-filters>
+              <h3>Property type</h3>
+              <label><input type="checkbox" name="property_type" value="Villa" /> Villa</label><br />
+              <label><input type="checkbox" name="property_type" value="Estate" /> Estate</label><br />
+              <label><input type="checkbox" name="property_type" value="Hospitality" /> Hospitality</label><br />
+              <label><input type="checkbox" name="property_type" value="Development" /> Development</label><br />
+
+              <h3>Location</h3>
+              <label><input type="checkbox" name="location" value="Limassol" /> Limassol</label><br />
+              <label><input type="checkbox" name="location" value="Paphos" /> Paphos</label><br />
+              <label><input type="checkbox" name="location" value="Larnaca" /> Larnaca</label><br />
+              <label><input type="checkbox" name="location" value="Nicosia" /> Nicosia</label><br />
+
+              <h3>Scope</h3>
+              <label><input type="checkbox" name="scope" value="Design" /> Design</label><br />
+              <label><input type="checkbox" name="scope" value="Build" /> Build</label><br />
+              <label><input type="checkbox" name="scope" value="Maintenance" /> Maintenance</label><br />
+              <label><input type="checkbox" name="scope" value="Consulting" /> Consulting</label><br />
+
+              <h3>Style</h3>
+              <label><input type="checkbox" name="style" value="Mediterranean" /> Mediterranean</label><br />
+              <label><input type="checkbox" name="style" value="Minimal" /> Minimal</label><br />
+              <label><input type="checkbox" name="style" value="Modern" /> Modern</label><br />
+              <label><input type="checkbox" name="style" value="Resort" /> Resort</label><br />
+
+              <h3>Constraints</h3>
+              <label><input type="checkbox" name="constraints" value="Salt air" /> Salt air</label><br />
+              <label><input type="checkbox" name="constraints" value="Limited access" /> Limited access</label><br />
+              <label><input type="checkbox" name="constraints" value="Wind" /> Wind</label><br />
+            </form>
+
+            <label for="sort">Sort</label>
+            <select id="sort" data-project-sort>
+              <option value="newest">Newest</option>
+              <option value="most_similar">Most similar</option>
+            </select>
+          </aside>
+
+          <div class="grid cols-2" data-projects-grid></div>
+        </div>
+      </section>
+      <div data-cta></div>
+    </main>
+    <div data-footer></div>
+
+    <script type="module" src="../assets/js/app.js"></script>
+    
+  </body>
+</html>

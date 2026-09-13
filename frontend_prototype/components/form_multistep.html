@@ -1,0 +1,62 @@
+<section class="section">
+  <div class="container">
+    <h2>Request a consultation</h2>
+    <form data-multistep-form>
+      <div data-step>
+        <div class="form-field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" required />
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <button class="btn" data-action="next">Next</button>
+      </div>
+      <div data-step hidden>
+        <div class="form-field">
+          <label for="location">Property location</label>
+          <input id="location" name="location" required />
+        </div>
+        <button class="btn secondary" data-action="prev">Back</button>
+        <button class="btn" data-action="next">Next</button>
+      </div>
+      <div data-step hidden>
+        <div class="form-field">
+          <label for="scope">Project scope</label>
+          <select id="scope" name="scope" required>
+            <option value="">Select</option>
+            <option>Design</option>
+            <option>Build</option>
+            <option>Maintenance</option>
+            <option>Consulting</option>
+          </select>
+        </div>
+        <button class="btn secondary" data-action="prev">Back</button>
+        <button class="btn" data-action="next">Next</button>
+      </div>
+      <div data-step hidden>
+        <div class="form-field">
+          <label for="assets">Assets or references (optional)</label>
+          <textarea id="assets" name="assets"></textarea>
+        </div>
+        <button class="btn secondary" data-action="prev">Back</button>
+        <button class="btn" data-action="next">Next</button>
+      </div>
+      <div data-step hidden>
+        <div class="notice">
+          <strong>Review</strong>
+          <p>Please confirm your details before sending.</p>
+        </div>
+        <div class="form-field">
+          <label>
+            <input type="checkbox" name="consent" required />
+            I consent to be contacted about my request.
+          </label>
+        </div>
+        <button class="btn secondary" data-action="prev">Back</button>
+        <button class="btn" data-action="submit">Send request</button>
+      </div>
+    </form>
+  </div>
+</section>

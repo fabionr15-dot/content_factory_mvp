@@ -1,0 +1,27 @@
+:root {
+  --color-background: #f7f6f4;
+  --color-surface: #ffffff;
+  --color-text: #1e1e1e;
+  --color-muted: #5d5d5d;
+  --color-border: #e2e0dc;
+  --color-accent: #1f4b3f;
+
+  --font-headline: "Georgia", "Times New Roman", serif;
+  --font-body: "Inter", "Arial", sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-1: 6px;
+  --radius-2: 10px;
+  --radius-3: 16px;
+
+  --shadow-1: 0 1px 4px rgba(0, 0, 0, 0.06);
+  --shadow-2: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
